@@ -6,6 +6,8 @@ BlinkClip is a cross-platform batch video processing tool for Mac, iPhone, iPad,
 
 Trim, crop, convert, compress, and process multiple videos at once without opening a traditional timeline editor. Configure an action once and apply it to your entire batch.
 
+[Website](https://blinkclip.baproj.com/) · [Download](https://blinkclip.baproj.com/download/) · [Try Online](https://blinkclip.baproj.com/online/) · [Demo](https://blinkclip.baproj.com/demo/) · [Documentation](https://blinkclip.baproj.com/docs/) · [Guides](https://blinkclip.baproj.com/guides/) · [Changelog](https://blinkclip.baproj.com/changelog/)
+
 ## Get BlinkClip
 
 | Platform | Requirements | Get it |
