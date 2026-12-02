@@ -1,53 +1,55 @@
 # BlinkClip
 
-**Edit without editing.**
+**Edit without editing**
 
-BlinkClip is a Mac app for batch video processing. It applies repetitive video tasks across multiple files without requiring a traditional timeline workflow.
+BlinkClip is a cross-platform batch video processing tool for Mac, iPhone, iPad, and the web.
 
-[Website](https://blinkclip.baproj.com/) · [Download](https://blinkclip.baproj.com/download/) · [Demo](https://blinkclip.baproj.com/demo/) · [Documentation](https://blinkclip.baproj.com/docs/) · [Guides](https://blinkclip.baproj.com/guides/) · [Changelog](https://blinkclip.baproj.com/changelog/)
+Trim, crop, convert, compress, and process multiple videos at once without opening a traditional timeline editor. Configure an action once and apply it to your entire batch.
+
+## Get BlinkClip
+
+| Platform | Requirements | Get it |
+| --- | --- | --- |
+| Mac | macOS 12.4 or later on Apple silicon or Intel. FFmpeg is bundled. | [Download for Mac](https://blinkclip.baproj.com/download/) |
+| iPhone | iOS 17 or later | [Download on the App Store](https://apps.apple.com/app/id6838526857) |
+| iPad | iPadOS 17 or later | [Download on the App Store](https://apps.apple.com/app/id6838526857) |
+| Web | A current browser with WebAssembly and Web Workers | [Open BlinkClip Online](https://blinkclip.baproj.com/online/) |
 
 ## What BlinkClip does
 
-- Trim the same time range from multiple videos.
-- Convert, compress, resize, or change the speed of a batch.
-- Merge videos or add an intro to each file.
-- Extract, mute, or add audio.
-- Insert a clip or apply an overlay.
-- Still Trim videos, Quick Crop them, or combine actions into reusable workflows.
+- **Video tools.** Trim clips or frozen endings, crop, convert formats, compress, resize, or change playback speed.
+- **Audio tools.** Extract audio, mute videos, or add, replace, or mix an audio track.
+- **Content tools.** Join clips, add an intro or outro, insert a clip, or apply an overlay.
+- **Automation.** Combine actions into an ordered workflow to run the same sequence across a batch.
 
-BlinkClip 1.2 includes these actions: Trim, Convert, Compress, Resolution, Speed, Merge, Add Intro, Extract Audio, Mute, Add Audio, Insert Clip, Overlay, Still Trim, Quick Crop, and Workflow.
+Available actions, formats, and options vary by edition. [Explore the action library](https://blinkclip.baproj.com/features/)
 
 ## How it works
 
-1. Select videos or a folder.
-2. Choose an action and configure it.
-3. Apply it to the batch.
-4. Process the files and review the finished videos.
+1. Add the videos you want to process together.
+2. Choose an action or workflow and configure it once for the batch.
+3. Process the batch, then review and save the results.
 
-## Requirements
+## BlinkClip Online
 
-- macOS 12.4 or later
-- No separate FFmpeg installation required
+[Open the full browser workspace](https://blinkclip.baproj.com/online/) to run one or more actions and download the results. These tools open with a specific action preselected.
 
-## Download
-
-The current release is **BlinkClip 1.2.1**, signed with Apple Developer ID and notarized by Apple.
-
-- [Download BlinkClip 1.2.1](https://github.com/IvanKudrenko/BlinkClip/releases/download/v1.2.1/BlinkClip-1.2.1.dmg)
-- [View the v1.2.1 release](https://github.com/IvanKudrenko/BlinkClip/releases/tag/v1.2.1)
-- [Open the official download page](https://blinkclip.baproj.com/download/)
-
-## Documentation
-
-- [Quick Start and action documentation](https://blinkclip.baproj.com/docs/)
-- [Guides](https://blinkclip.baproj.com/guides/)
-- [FAQ](https://blinkclip.baproj.com/faq/)
-- [Changelog](https://blinkclip.baproj.com/changelog/)
+- [Trim videos](https://blinkclip.baproj.com/tools/trim-video/) · [Crop videos](https://blinkclip.baproj.com/tools/crop-video/) · [Batch convert videos](https://blinkclip.baproj.com/tools/batch-convert-video/) · [Compress videos](https://blinkclip.baproj.com/tools/compress-video/)
+- [Remove audio](https://blinkclip.baproj.com/tools/remove-audio/) · [Extract audio](https://blinkclip.baproj.com/tools/extract-audio/) · [Add an intro or outro](https://blinkclip.baproj.com/tools/add-intro/)
 
 ## Privacy
 
-Video processing happens locally on your Mac.
+BlinkClip processes selected media locally on Mac, iPhone, and iPad. BlinkClip Online processes files inside the browser tab with FFmpeg WebAssembly. Your media stays on your device during processing. [Read the privacy policy](https://blinkclip.baproj.com/privacy/)
 
-## Repository purpose
+## Learn and explore
 
-This public repository hosts BlinkClip releases and product information. The application source code is not published in this repository.
+- [Quick start and documentation](https://blinkclip.baproj.com/docs/) · [Step-by-step guides](https://blinkclip.baproj.com/guides/) · [BlinkClip on YouTube](https://www.youtube.com/@BlinkClipApp)
+- [FAQ](https://blinkclip.baproj.com/faq/) · [Changelog](https://blinkclip.baproj.com/changelog/) · [GitHub releases](https://github.com/IvanKudrenko/BlinkClip/releases)
+
+## Support
+
+For installation help, bug reports, or feature requests, email [blinkclip.app@gmail.com](mailto:blinkclip.app@gmail.com).
+
+## About this repository
+
+This public repository distributes BlinkClip releases and provides product information. Application source code lives in a separate repository.
